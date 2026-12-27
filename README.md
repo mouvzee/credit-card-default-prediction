@@ -6,7 +6,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 
-**Authors:** Maura Gallinari, Luana Tamborrino (@lulune24)
+**Authors:** Maura Gallinari, [Luana Tamborrino](https://github.com/lulune24)
 **Report:** [`report/credit_card_default_report.pdf`](report/credit_card_default_report.pdf)
 
 ## Overview
